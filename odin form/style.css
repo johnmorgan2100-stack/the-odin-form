@@ -1,0 +1,141 @@
+*{
+color: black;
+}
+body{
+    background-color: aliceblue;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    font-family:  Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica', sans-serif;
+}
+@font-face {
+    font-family: Norse;
+    src: url('Norsebold.otf');
+}
+.form-container{
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    width: 100%;
+}
+.side-bar{
+    display: flex;
+    flex: 0 0 40%;
+    background-image: url('nature.jpg');
+    background-size: cover;
+    background-position: center;
+    align-items: flex-start;
+    padding-top: 100px;
+    box-sizing: border-box;
+}
+.logo-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    padding: 15px 0;
+}
+.logo-icon{
+    width: auto;
+    height: 80px;
+}
+.logo-name{
+    font-family: Norse;
+    color: white;
+    font-size: 3.5rem;
+    letter-spacing: 3px;
+}
+.form-content{
+    display: flex;
+    flex: 0 0 60%;
+    flex-direction: column;
+}
+.form-header{
+    padding-left:50px;
+}
+.header-text{
+    font-size: 1.35rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #1f2937;
+    margin-bottom: 25px;
+}
+.last{
+    font-size:1.3rem;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 70px;
+}
+.sign-up-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.form-content-sub{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 40px;
+    max-width: 100%;
+    background-color: white;
+    border: none;
+    padding: 20px;
+    box-shadow: 0 15px 12px -10px rgba(0, 0, 0, 0.4);
+    margin-bottom: 15px;
+}
+.form-content-sub h2{
+    flex: 0 0 100%;
+    margin:0 0 10px 0;
+}
+.email-input, .name-input, .tel-input, .password{
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 calc(50% - 20px);
+}
+.form-content-sub input{
+    padding:8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-top: 6px;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+.form-content-sub input:focus{
+    border-color: #3b82f6;
+}
+.form-content-sub input:invalid{
+    border-color: red;
+}
+
+button{
+    width:200px;
+    height: 35px;
+    background-color: rgb(31, 92, 31);
+    color: white;
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 5px;
+    margin-left: 50px ;
+}
+button:hover{
+    background-color: forestgreen;
+}
+.log-in{
+    font-size: 1.35rem;
+    padding-top: 15px;
+    margin-left: 50px;
+}
+.log-in a{
+    color: #596d48;
+    text-decoration: none;
+}
+.log-in a:hover{
+    color: #596d48;
+    text-decoration: underline;
+}
